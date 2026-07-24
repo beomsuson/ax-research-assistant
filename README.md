@@ -11,7 +11,8 @@ llm-chatbot_ax-research-assistant
 정량 비교**하여 품질·속도·비용 트레이드오프를 검증했습니다.
 
 <!-- TODO: 대표 스크린샷 1장 (여러 기관 리포트를 교차 인용하는 답변 화면) -->
-![데모](images/chatbot_image.png)
+![데모]<img width="1617" height="1532" alt="chatbot_image" src="https://github.com/user-attachments/assets/d151ecf0-e616-483c-9cc0-14a17ef437d5" />
+png)
 
 ---
 
