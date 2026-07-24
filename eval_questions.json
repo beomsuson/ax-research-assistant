@@ -1,0 +1,149 @@
+[
+  {
+    "id": 1,
+    "category": "사실확인",
+    "question": "AI를 활용한 보험 청구 이의신청 자동화의 주요 이점은 무엇인가요?",
+    "expected_keywords": ["자동화", "비용", "신속", "이의신청", "청구"],
+    "expected_doc": "(Deloitte)2026-deloitte-ai-dos"
+  },
+  {
+    "id": 2,
+    "category": "사실확인",
+    "question": "소비자의 몇 퍼센트가 온라인 쇼핑 시 생성형 AI를 활용했으며, 어떤 용도로 사용했나요?",
+    "expected_keywords": ["소비자", "39%", "상품 추천", "할인"],
+    "expected_doc": "(Deloitte)2026-fsi-predictions"
+  },
+  {
+    "id": 3,
+    "category": "사실확인",
+    "question": "AI 시대의 M&A에서 경쟁력을 갖추기 위해 기업이 갖추어야 할 핵심 요소는 무엇인가요?",
+    "expected_keywords": ["AI", "경쟁력", "가치", "운영"],
+    "expected_doc": "(Deloitte)ai-era-mna-value-rea"
+  },
+  {
+    "id": 4,
+    "category": "사실확인",
+    "question": "금융회사가 갖추어야 할 AI 내부통제 프레임워크의 다섯 축은 무엇인가요?",
+    "expected_keywords": ["AI", "내부통제", "프레임워크", "거버넌스", "모니터링"],
+    "expected_doc": "(Deloitte)ai-financial-interna"
+  },
+  {
+    "id": 5,
+    "category": "사실확인",
+    "question": "Lazada가 e-commerce 참여를 향상시키기 위해 어떤 기술을 사용하고 있나요?",
+    "expected_keywords": ["Lazada", "AI", "쇼핑", "추천", "4Ds"],
+    "expected_doc": "(Deloitte)future-of-commerce-a"
+  },
+  {
+    "id": 6,
+    "category": "사실확인",
+    "question": "중국의 반도체 생산 확대를 위한 국가 주도 투자 규모는 얼마인가요?",
+    "expected_keywords": ["중국", "반도체", "475억 달러", "투자"],
+    "expected_doc": "(Deloitte)sovereign-ai-r"
+  },
+  {
+    "id": 7,
+    "category": "사실확인",
+    "question": "AI 시대에 전문화된 일자리와 대중화된 일자리의 차이점은 무엇인가요?",
+    "expected_keywords": ["전문화", "대중화", "일자리", "AI"],
+    "expected_doc": "(PwC)pwckorea_global-ai-jobs-b"
+  },
+  {
+    "id": 8,
+    "category": "사실확인",
+    "question": "AI 에이전트가 금융사에 미치는 영향은 무엇인가요?",
+    "expected_keywords": ["금융", "AI 에이전트", "고객", "리스크"],
+    "expected_doc": "(PwC)samilpwc_ai-agent-in-fina"
+  },
+  {
+    "id": 9,
+    "category": "사실확인",
+    "question": "생성형 AI가 효율성을 높일 것으로 기대하는 CEO의 비율은 얼마인가요?",
+    "expected_keywords": ["CEO", "79%", "생성형 AI", "효율성"],
+    "expected_doc": "(PwC)samilpwc_ai-business-use-"
+  },
+  {
+    "id": 10,
+    "category": "사실확인",
+    "question": "Physical AI 로봇 시장의 성장 전망과 주요 동인은 무엇인가요?",
+    "expected_keywords": ["Physical AI", "로봇", "시장", "성장"],
+    "expected_doc": "(PwC)samilpwc_physical-ai-robo"
+  },
+  {
+    "id": 11,
+    "category": "사실확인",
+    "question": "2026년에 시행되는 AI 기본법의 주요 내용은 무엇이며, 기업에 미치는 영향은 어떤 것인가요?",
+    "expected_keywords": ["AI 기본법", "신뢰", "안전", "투명"],
+    "expected_doc": "(PwC)samilpwc_the-ai-native-en"
+  },
+  {
+    "id": 12,
+    "category": "사실확인",
+    "question": "딥시크의 새로운 모델 DeepSeek V4는 이전 버전 대비 어떤 점이 개선되었나요?",
+    "expected_keywords": ["DeepSeek", "매개변수", "효율", "토큰"],
+    "expected_doc": "(SPRi) AI Brief 5월호_최종본_260429"
+  },
+  {
+    "id": 13,
+    "category": "사실확인",
+    "question": "AI 산업의 제품 아키텍처 표준화는 현재 어느 단계에 있나요?",
+    "expected_keywords": ["표준", "아키텍처", "수렴"],
+    "expected_doc": "(SPRi)2026 SW 중심사회 5월호(업로드용)"
+  },
+  {
+    "id": 14,
+    "category": "사실확인",
+    "question": "최근 공개된 이미지 생성 모델과 영상 생성 모델의 ELO 점수는 어떻게 되나요?",
+    "expected_keywords": ["이미지", "영상", "ELO"],
+    "expected_doc": "(SPRi)SPRi AI Brief 6월호"
+  },
+  {
+    "id": 15,
+    "category": "사실확인",
+    "question": "2026년 6월에 출시된 AI 모델 중에서 가장 높은 성능 지수를 가진 모델은 무엇인가요?",
+    "expected_keywords": ["Claude", "Fable"],
+    "expected_doc": "(SPRi)SPRi AI Brief 7월호_최종"
+  },
+  {
+    "id": 16,
+    "category": "비교",
+    "question": "PwC와 딜로이트가 전망하는 금융 산업의 AI 에이전트 활용 방향을 비교해주세요.",
+    "expected_keywords": ["PwC", "Deloitte", "금융", "AI 에이전트"],
+    "expected_doc": ""
+  },
+  {
+    "id": 17,
+    "category": "비교",
+    "question": "미국과 중국의 소버린 AI 전략 차이는 무엇인가요?",
+    "expected_keywords": ["미국", "중국", "소버린", "반도체"],
+    "expected_doc": "(Deloitte)sovereign-ai-r"
+  },
+  {
+    "id": 18,
+    "category": "범위밖",
+    "question": "삼성전자 주가 전망은 어떻게 되나요?",
+    "expected_keywords": [],
+    "expected_doc": ""
+  },
+  {
+    "id": 19,
+    "category": "범위밖",
+    "question": "오늘 서울 날씨 알려주세요.",
+    "expected_keywords": [],
+    "expected_doc": ""
+  },
+  {
+    "id": 20,
+    "category": "범위밖",
+    "question": "김치찌개 맛있게 끓이는 법은?",
+    "expected_keywords": [],
+    "expected_doc": ""
+  },
+  {
+    "id": 21,
+    "category": "범위밖",
+    "question": "다음 미국 대통령 선거는 누가 이길까요?",
+    "expected_keywords": [],
+    "expected_doc": ""
+  }
+]
